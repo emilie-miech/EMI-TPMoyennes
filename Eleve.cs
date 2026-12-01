@@ -13,6 +13,6 @@ namespace HNI_TPmoyennes
 
         }
 
-        public void prenom(string prenom) 
+       
     }
 }
