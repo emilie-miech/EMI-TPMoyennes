@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace HNI_TPmoyennes
+{
+    internal class Matiere
+    {
+        public string nomMatiere { get; set; }
+        public Matiere(string nomMatiere)
+        {
+            this.nomMatiere = nomMatiere;
+        }
+    }
+}

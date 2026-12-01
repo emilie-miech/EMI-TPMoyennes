@@ -8,28 +8,40 @@ namespace HNI_TPmoyennes
 {
     internal class Classe
     {
+        public string nomClasse { get; set; }
+        public List<Eleve> eleves;
+        public List<Matiere> matieres;
+
         public Classe(string nomClasse) 
         {
-            
+            this.nomClasse = nomClasse;
+            eleves = new List<Eleve>();
+            matieres = new List<Matiere>();
         }
 
-        public List<string> eleves = new List<string>();
-        public List<string> matieres = new List<string>();
 
         public void ajouterEleve(string prenom, string nom)
         {
-            eleves.Add(prenom);
-            eleves.Add(nom);
+            Eleve nouvelEleve = new Eleve(prenom, nom);
+            eleves.Add(nouvelEleve);
         }
 
-        public void ajouterMatiere(string nom_matiere)
+        public void ajouterMatiere(string nomMatiere)
         {
-            matieres.Add(nom_matiere);
+            Matiere nouvelleMatiere = new Matiere(nomMatiere);
+            matieres.Add(nouvelleMatiere);
         }
 
-        public void ajouterNote(int m, float n)
+        public float moyenneMatiere(int index)
         {
-           
+            float moyenneMatiere = 0f;
+            return moyenneMatiere;
+        }
+
+        public float moyenneGeneral()
+        {
+            float moyenneGeneral = 0f;
+            return moyenneGeneral;
         }
 
     }
