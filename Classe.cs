@@ -8,7 +8,7 @@ namespace HNI_TPmoyennes
 {
     internal class Classe
     {
-        public Classe(string nom_classe) 
+        public Classe(string nomClasse) 
         {
             
         }

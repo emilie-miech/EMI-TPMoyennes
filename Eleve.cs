@@ -14,5 +14,14 @@ namespace HNI_TPmoyennes
         }
 
        
+       
+        public void moyenneMatiere(int index)
+        {
+
+        }
+        public void moyenneGeneral()
+        {
+
+        }
     }
 }
