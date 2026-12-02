@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Formation\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj": {}
+    "C:\\Users\\33781\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Formation\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj": {
+    "C:\\Users\\33781\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Formation\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj",
+        "projectUniqueName": "C:\\Users\\33781\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj",
         "projectName": "HNI-TPmoyennes",
-        "projectPath": "C:\\Users\\Formation\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj",
-        "packagesPath": "C:\\Users\\Formation\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Formation\\source\\repos\\EMI-TPMoyennes\\obj\\",
+        "projectPath": "C:\\Users\\33781\\source\\repos\\EMI-TPMoyennes\\HNI-TPmoyennes.csproj",
+        "packagesPath": "C:\\Users\\33781\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\33781\\source\\repos\\EMI-TPMoyennes\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Formation\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\33781\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -30,6 +26,7 @@
         },
         "frameworks": {
           "net7.0": {
+            "framework": "net7.0",
             "targetAlias": "net7.0",
             "projectReferences": {}
           }
@@ -44,10 +41,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net7.0": {
+          "framework": "net7.0",
           "targetAlias": "net7.0",
           "imports": [
             "net461",
@@ -65,7 +63,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100\\RuntimeIdentifierGraph.json"
         }
       }
     }

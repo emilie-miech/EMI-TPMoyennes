@@ -11,7 +11,9 @@ namespace HNI_TPmoyennes
         public string prenom { get; set; }
         public string nom { get; set; }
         public List<Note> notes;
-        public Eleve(string nomClasse, string prenom, string nom)
+        List<float> listeMoyEleve = new List<float>();
+
+        public Eleve(string prenom, string nom)
         {
             this.prenom = prenom;
             this.nom = nom;
@@ -25,29 +27,41 @@ namespace HNI_TPmoyennes
 
 
         public float moyenneMatiere(int index)
-        {        
-            for (int i = 0; i<notes.Count; i++)
-            {
-                float moyenneMatiere = 0f;
-                if (notes[i(0)] =index)
-                {
-                    moyenneMatiere += ??;
-                }
-                moyenneMatiere = moyenneMatiere / 5;
-                return moyenneMatiere;
-            }
+        {
 
+            if (notes.Count > 0)
+            {
+                for (int i = 0; i < 10; i++)
+                {
+                    float moyenne = 0.00f;
+                    int nbNotes = 0;
+                    foreach (Note n in notes)
+                    {
+                        if (n.matiere == i)
+                        {
+                            moyenne += n.note;
+                            nbNotes++;
+                        }
+                    }
+                    moyenne = nbNotes > 0 ? moyenne / nbNotes : 0;
+                    listeMoyEleve.Add(moyenne);
+                }
+
+            }
+            return listeMoyEleve[index];
         }
 
             
 
         public float moyenneGeneral()
         {
-            for (int i = 0; i < matieres.Count; i++)
+            float moyenneGeneral = 0.00f;
+            for (int i = 0; i < listeMoyEleve.Count; i++)
             {
-                float moyenneMatiere = 0f;
-                return moyenneMatiere;
+                moyenneGeneral += listeMoyEleve[i];
             }
+            moyenneGeneral = listeMoyEleve.Count > 0 ? moyenneGeneral / listeMoyEleve.Count : 0;
+            return moyenneGeneral;
         }
     }
 
