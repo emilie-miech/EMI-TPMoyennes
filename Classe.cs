@@ -10,14 +10,14 @@ namespace HNI_TPmoyennes
     {
         public string nomClasse { get; set; }
         public List<Eleve> eleves;
-        public List<Matiere> matieres;
+        public List<string> matieres { get; set; }
         public List<float> listMoyClasse = new List<float>();
 
         public Classe(string nomClasse) 
         {
             this.nomClasse = nomClasse;
             eleves = new List<Eleve>();
-            matieres = new List<Matiere>();
+            matieres = new List<string>();
         }
 
 
@@ -29,7 +29,7 @@ namespace HNI_TPmoyennes
 
         public void ajouterMatiere(string nomMatiere)
         {
-            Matiere nouvelleMatiere = new Matiere(nomMatiere);
+            string nouvelleMatiere = new string(nomMatiere);
             matieres.Add(nouvelleMatiere);
         }
 
@@ -40,7 +40,7 @@ namespace HNI_TPmoyennes
             {
                 float moyenne = 0.00f;
                 int nbEleves = 0;
-                foreach (Matiere matiere in matieres)
+                foreach (string matiere in matieres)
                 {
                     for (int i = 0; i < eleves.Count; i++)
                     {
@@ -53,10 +53,9 @@ namespace HNI_TPmoyennes
                 
             }
             
-            return listMoyClasse[index];
+            return MathF.Round(listMoyClasse[index], 2);
         }
             
-        
 
         public float moyenneGeneral()
         {
@@ -66,7 +65,7 @@ namespace HNI_TPmoyennes
                 moyenneGeneral += listMoyClasse[i];
             }
             moyenneGeneral = listMoyClasse.Count > 0 ? moyenneGeneral / listMoyClasse.Count : 0;
-            return moyenneGeneral;
+            return MathF.Round(moyenneGeneral, 2);
         }
 
     }

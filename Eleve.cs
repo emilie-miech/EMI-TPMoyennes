@@ -25,7 +25,8 @@ namespace HNI_TPmoyennes
             notes.Add(nouvelleNote);
         }
 
-
+        //Methode qui calcule toutes les moyennes d'un élève et les stocke dans une liste
+        //Retourne la moyenne de la matière correspondant à l'index passé en paramètre
         public float moyenneMatiere(int index)
         {
 
@@ -48,11 +49,11 @@ namespace HNI_TPmoyennes
                 }
 
             }
-            return listeMoyEleve[index];
+            return MathF.Round(listeMoyEleve[index], 2);
         }
 
-            
 
+        //Méthode calculant la moyenne générale d'un élève
         public float moyenneGeneral()
         {
             float moyenneGeneral = 0.00f;
@@ -61,7 +62,7 @@ namespace HNI_TPmoyennes
                 moyenneGeneral += listeMoyEleve[i];
             }
             moyenneGeneral = listeMoyEleve.Count > 0 ? moyenneGeneral / listeMoyEleve.Count : 0;
-            return moyenneGeneral;
+            return MathF.Round(moyenneGeneral, 2);
         }
     }
 
