@@ -23,7 +23,7 @@ namespace HNI_TPmoyennes
 
         public void ajouterEleve(string prenom, string nom)
         {
-            Eleve nouvelEleve = new Eleve(prenom, nom);
+            Eleve nouvelEleve = new Eleve(prenom, nom, matieres);
             eleves.Add(nouvelEleve);
         }
 
@@ -35,36 +35,30 @@ namespace HNI_TPmoyennes
 
         public float moyenneMatiere(int index)
         {
-
+            float moyenne = 0f;
             if (eleves.Count > 0)
-            {
-                float moyenne = 0.00f;
-                int nbEleves = 0;
-                foreach (string matiere in matieres)
+            {            
+                for (int i = 0; i < eleves.Count; i++)
                 {
-                    for (int i = 0; i < eleves.Count; i++)
-                    {
-                        moyenne += eleves[i].moyenneMatiere(index);
-                        nbEleves++;
-                    }
-                    moyenne = nbEleves > 0 ? moyenne / nbEleves : 0;
-                    listMoyClasse.Add(moyenne);
+                     moyenne += eleves[i].moyenneMatiere(index);
                 }
-                
-            }
-            
-            return MathF.Round(listMoyClasse[index], 2);
+                moyenne = moyenne / eleves.Count;                
+            }        
+            return MathF.Round(moyenne, 2);
         }
             
 
         public float moyenneGeneral()
         {
-            float moyenneGeneral = 0.00f;
-            for (int i = 0; i < listMoyClasse.Count; i++)
+            float moyenneGeneral = 0f;
+            if (matieres.Count > 0)
             {
-                moyenneGeneral += listMoyClasse[i];
+                for (int i = 0; i < matieres.Count; i++)
+                {
+                    moyenneGeneral += moyenneMatiere(i);
+                }
+                moyenneGeneral = moyenneGeneral / matieres.Count;
             }
-            moyenneGeneral = listMoyClasse.Count > 0 ? moyenneGeneral / listMoyClasse.Count : 0;
             return MathF.Round(moyenneGeneral, 2);
         }
 

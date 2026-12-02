@@ -11,13 +11,15 @@ namespace HNI_TPmoyennes
         public string prenom { get; set; }
         public string nom { get; set; }
         public List<Note> notes;
+        List<string> matieres;
         List<float> listeMoyEleve = new List<float>();
 
-        public Eleve(string prenom, string nom)
+        public Eleve(string prenom, string nom, List<string> matieres)
         {
             this.prenom = prenom;
             this.nom = nom;
             notes = new List<Note>();
+            this.matieres = matieres;
         }
 
         public void ajouterNote(Note nouvelleNote)
@@ -29,12 +31,12 @@ namespace HNI_TPmoyennes
         //Retourne la moyenne de la matière correspondant à l'index passé en paramètre
         public float moyenneMatiere(int index)
         {
-
+            listeMoyEleve.Clear();
             if (notes.Count > 0)
             {
-                for (int i = 0; i < 10; i++)
+                for (int i = 0; i < matieres.Count; i++)
                 {
-                    float moyenne = 0.00f;
+                    float moyenne = 0f;
                     int nbNotes = 0;
                     foreach (Note n in notes)
                     {
@@ -56,7 +58,7 @@ namespace HNI_TPmoyennes
         //Méthode calculant la moyenne générale d'un élève
         public float moyenneGeneral()
         {
-            float moyenneGeneral = 0.00f;
+            float moyenneGeneral = 0f;
             for (int i = 0; i < listeMoyEleve.Count; i++)
             {
                 moyenneGeneral += listeMoyEleve[i];
